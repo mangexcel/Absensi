@@ -38,7 +38,7 @@ nav{display:flex;flex-direction:column}nav button{flex:none}nav small{color:#647
 <div id="app" hidden><nav></nav><div id="shade"></div><header><button id="burger" class="alt" aria-label="Buka menu">☰</button><strong id="judul"></strong></header><main></main></div><div id="toast"></div>
 <script>window.onerror=function(m,f,baris){var g=document.getElementById('galat');if(g)g.textContent='Galat: '+m+' (baris '+baris+')'}</script>
 <script>
-const API_URL=''; // tempel URL /exec Apps Script di sini
+const API_URL='https://script.google.com/macros/s/AKfycbxqbRBVWCC6FjTWzqm-nGvBTJ1nO8ZkdMRImDr0BCT0pY4fxImuBdxN6LHPaU0KMN7K/exec'; // tempel URL /exec Apps Script di sini
 const $=q=>document.querySelector(q),esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let U,D,scanner,stream,gps,timer;
 const hari=(n=0)=>new Intl.DateTimeFormat('en-CA',{timeZone:U?.setting?.zona||'Asia/Jakarta'}).format(Date.now()-n*864e5);
